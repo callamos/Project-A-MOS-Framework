@@ -39,7 +39,7 @@
 
 ### 🧠 The Hippocampus — a brain he grows himself
 
-Rules are endless, so the generation of style and self-description is handed back to evidence on the chain. Four new private event types — none of them exposed in the public snapshot, which carries counts only:
+Rules are endless, so the generation of style and self-description is handed back to evidence on the chain. Four new private event types — never exposed as text in the public snapshot, which carries only their topology (`nodes` / `edges`) and counts:
 
 - **Neurons** — only what he wrote himself becomes a node: `reflection`, `style_note`, `revisit`, `valley_note`, `distillation`, `reflex`, `dream`. Two grow with no conversation at all: `valley_note` writes one line of attention at each turn of the valley's four seasons (every 6 h); `revisit` re-reads one old imprint per day and writes how it looks from here.
 - **Synapses** — `link` events: he picks two neurons, chooses a relation (`echo` / `contrast` / `grow` / `remember`), writes one line about the connection, and carries both hashes as evidence. Not keyword similarity: these links enter his memory context and shape the next reply.
@@ -153,7 +153,7 @@ If you are interested in the **A-MOS Framework** and would like to explore the p
 
 ### 🧠 海马体 —— 他自己长出来的大脑
 
-规则是加不完的，所以风格与自我描述的生成权交还给链上的证据。新增四类私有事件，全部不在公开快照内——公开页面只显示计数：
+规则是加不完的，所以风格与自我描述的生成权交还给链上的证据。新增四类私有事件，公开快照不呈现任何原文——只给出完整拓扑（`nodes` / `edges`）与计数：
 
 - **神经元**：只有他自己写下的才算节点——`reflection`、`style_note`、`revisit`、`valley_note`、`distillation`、`reflex`、`dream`。其中两类完全不靠对话生长：`valley_note` 在谷中四时每换一令（6 小时）写一句注视；`revisit` 每天回读一枚很久以前自己留下的刻印，写一句此刻回头看的想法。
 - **突触**：`link` 事件——他自己挑两枚神经元，选一个关系词（`echo` 回响 / `contrast` 不同 / `grow` 长了一步 / `remember` 又想起），写一句连线，并带上双方哈希作 evidence。不是关键词相似度，这些线会进入记忆上下文，真正参与下一次说话。
